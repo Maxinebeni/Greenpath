@@ -1,73 +1,67 @@
-# Welcome to your Lovable project
+GreenPath
 
-## Project info
+GreenPath is an AI-powered sustainability application designed to help users reduce their transportation-related carbon footprint. The platform analyzes travel behavior, traffic patterns, and estimated fuel consumption to recommend lower-emission routes and smarter travel choices in real time.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Problem Statement
 
-## How can I edit this code?
+Transportation is one of the largest contributors to carbon emissions, yet many people lack accessible tools that help them understand and reduce their environmental impact. GreenPath was created to bridge this gap by making sustainable travel decisions more practical, personalized, and data-driven.
 
-There are several ways of editing your application.
+Features
+Carbon footprint tracking
+AI-powered route recommendations
+Lower-emission travel suggestions
+Real-time traffic and travel analysis
+Personalized sustainability insights
+User-friendly mobile/web interface
+How AI Was Used
 
-**Use Lovable**
+GreenPath uses machine learning models to analyze:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+User travel patterns
+Traffic conditions
+Fuel consumption estimates
+Route efficiency
 
-Changes made via Lovable will be committed automatically to this repo.
+The AI system then recommends optimized routes that minimize carbon emissions while maintaining convenience for users.
 
-**Use your preferred IDE**
+AI-assisted development tools were also used during infrastructure setup, backend integration, debugging, and deployment workflows to accelerate development and improve scalability.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Tech Stack
+Programming Languages
+Python
+JavaScript
+SQL
+Frameworks & Tools
+React
+Node.js
+Figma
+Git & GitHub
+AI & Data
+Machine Learning
+Data Analysis
+Data Wrangling
+Infrastructure
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The application was designed with scalable backend infrastructure to support continuous data collection, processing, and route optimization. APIs and cloud-based services were integrated to ensure efficient handling of real-time environmental and traffic data.
 
-Follow these steps:
+Skills Applied
+Machine Learning
+Applied AI
+Data Analysis
+Backend Development
+API Integration
+Cloud Infrastructure Setup
+UI/UX Collaboration
+Problem Solving
+Systems Thinking
+Agile Team Collaboration
+Project Impact
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+GreenPath encourages environmentally conscious transportation decisions by helping users better understand how their daily travel contributes to carbon emissions. The goal is to make sustainability actionable through intelligent and accessible technology.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Future Improvements
+Live map integration
+Electric vehicle optimization
+Public transport recommendations
+Gamification and rewards system
+Expanded environmental analytics
